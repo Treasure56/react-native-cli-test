@@ -11,6 +11,13 @@
 		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
 		761780ED2CA45674006654EE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761780EC2CA45674006654EE /* AppDelegate.swift */; };
 		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		E39D6AC24DDF4E97BFE16B45 /* Manrope-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 939EC10B82244DB78D9F1A8C /* Manrope-Bold.ttf */; };
+		4BB1ED81A1494B578E9F08CD /* Manrope-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 37784B9DBA97454A81C6B69F /* Manrope-ExtraBold.ttf */; };
+		BDC74A37D0BC4A60B12AFFE9 /* Manrope-ExtraLight.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 0D790D45FF7F4571AD0DD584 /* Manrope-ExtraLight.ttf */; };
+		4E4773D8118C41F9B4E5928E /* Manrope-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 5608052F2DCE4268A1520E23 /* Manrope-Light.ttf */; };
+		B1D81CD08EB64A688F42341B /* Manrope-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = DA673EE765F84601A192D282 /* Manrope-Medium.ttf */; };
+		9BC20B19B2904137AB0A8E7C /* Manrope-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D2C2A2F114EE46C8AE2A6F34 /* Manrope-Regular.ttf */; };
+		E5F08C89E66A422E9AC79CB9 /* Manrope-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D006956EC0E5416682494047 /* Manrope-SemiBold.ttf */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -24,6 +31,13 @@
 		761780EC2CA45674006654EE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = testapp/AppDelegate.swift; sourceTree = "<group>"; };
 		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = testapp/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
+		939EC10B82244DB78D9F1A8C /* Manrope-Bold.ttf */ = {isa = PBXFileReference; name = "Manrope-Bold.ttf"; path = "../assets/fonts/Manrope-Bold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		37784B9DBA97454A81C6B69F /* Manrope-ExtraBold.ttf */ = {isa = PBXFileReference; name = "Manrope-ExtraBold.ttf"; path = "../assets/fonts/Manrope-ExtraBold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		0D790D45FF7F4571AD0DD584 /* Manrope-ExtraLight.ttf */ = {isa = PBXFileReference; name = "Manrope-ExtraLight.ttf"; path = "../assets/fonts/Manrope-ExtraLight.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		5608052F2DCE4268A1520E23 /* Manrope-Light.ttf */ = {isa = PBXFileReference; name = "Manrope-Light.ttf"; path = "../assets/fonts/Manrope-Light.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		DA673EE765F84601A192D282 /* Manrope-Medium.ttf */ = {isa = PBXFileReference; name = "Manrope-Medium.ttf"; path = "../assets/fonts/Manrope-Medium.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		D2C2A2F114EE46C8AE2A6F34 /* Manrope-Regular.ttf */ = {isa = PBXFileReference; name = "Manrope-Regular.ttf"; path = "../assets/fonts/Manrope-Regular.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		D006956EC0E5416682494047 /* Manrope-SemiBold.ttf */ = {isa = PBXFileReference; name = "Manrope-SemiBold.ttf"; path = "../assets/fonts/Manrope-SemiBold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -74,6 +88,7 @@
 				83CBBA001A601CBA00E9B192 /* Products */,
 				2D16E6871FA4F8E400B85C8A /* Frameworks */,
 				BBD78D7AC51CEA395F1C20DB /* Pods */,
+				07E8D50542264CC181E99F7B /* Resources */,
 			);
 			indentWidth = 2;
 			sourceTree = "<group>";
@@ -96,6 +111,21 @@
 			);
 			path = Pods;
 			sourceTree = "<group>";
+		};
+		07E8D50542264CC181E99F7B /* Resources */ = {
+			isa = "PBXGroup";
+			children = (
+				939EC10B82244DB78D9F1A8C /* Manrope-Bold.ttf */,
+				37784B9DBA97454A81C6B69F /* Manrope-ExtraBold.ttf */,
+				0D790D45FF7F4571AD0DD584 /* Manrope-ExtraLight.ttf */,
+				5608052F2DCE4268A1520E23 /* Manrope-Light.ttf */,
+				DA673EE765F84601A192D282 /* Manrope-Medium.ttf */,
+				D2C2A2F114EE46C8AE2A6F34 /* Manrope-Regular.ttf */,
+				D006956EC0E5416682494047 /* Manrope-SemiBold.ttf */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+			path = "";
 		};
 /* End PBXGroup section */
 
@@ -159,6 +189,13 @@
 			files = (
 				81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */,
 				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
+				E39D6AC24DDF4E97BFE16B45 /* Manrope-Bold.ttf in Resources */,
+				4BB1ED81A1494B578E9F08CD /* Manrope-ExtraBold.ttf in Resources */,
+				BDC74A37D0BC4A60B12AFFE9 /* Manrope-ExtraLight.ttf in Resources */,
+				4E4773D8118C41F9B4E5928E /* Manrope-Light.ttf in Resources */,
+				B1D81CD08EB64A688F42341B /* Manrope-Medium.ttf in Resources */,
+				9BC20B19B2904137AB0A8E7C /* Manrope-Regular.ttf in Resources */,
+				E5F08C89E66A422E9AC79CB9 /* Manrope-SemiBold.ttf in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
